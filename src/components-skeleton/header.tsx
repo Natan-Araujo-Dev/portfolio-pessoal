@@ -78,9 +78,16 @@ export default function Header() {
 			<div data-header-name inert={compact} className="text-green-dark dark:text-green-light expand-sm">
 				<a
 					href="#inicio"
+					aria-label="Natan Araujo"
 					className="inline-flex items-center -mx-2 -my-1 px-2 py-1 rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-light"
 				>
-					<Text variant="tomorrow-header-name">Natan Araujo</Text>
+					<Text variant="tomorrow-header-name" className="inline-flex items-center">
+						<span
+							aria-hidden="true"
+							className="size-[1.17em] shrink-0 bg-current mask-[url(/portfolio-logo.svg)] mask-contain mask-no-repeat dark:bg-[#c4ff00]"
+						/>
+						atan Araujo
+					</Text>
 				</a>
 			</div>
 
