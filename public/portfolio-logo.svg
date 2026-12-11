@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
   <style>
     @media (prefers-color-scheme: light) {
       path { stroke: #16181a; }
     }
   </style>
   <path
-    d="M5.6207 6.31811 L4.07874 14 L5.6207 21.68189 M9.04092 7.08346 L18.96218 20.91654 M22.36763 6.31811 L23.92126 14 L22.36763 21.68189"
+    d="M3.6207 4.31811 L2.07874 12 L3.6207 19.68189 M7.04092 5.08346 L16.96218 18.91654 M20.36763 4.31811 L21.92126 12 L20.36763 19.68189"
     fill="none"
     stroke="#c4ff00"
     stroke-width="2"

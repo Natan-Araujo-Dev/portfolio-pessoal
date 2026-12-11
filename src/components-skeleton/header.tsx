@@ -84,7 +84,7 @@ export default function Header() {
 					<Text variant="tomorrow-header-name" className="inline-flex items-center">
 						<span
 							aria-hidden="true"
-							className="size-[1.17em] shrink-0 bg-current mask-[url(/portfolio-logo.svg)] mask-contain mask-no-repeat dark:bg-[#c4ff00]"
+							className="h-[0.75em] aspect-[25/18] shrink-0 bg-current mask-[url(/portfolio-header.svg)] mask-contain mask-no-repeat dark:bg-[#c4ff00]"
 						/>
 						atan Araujo
 					</Text>
