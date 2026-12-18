@@ -318,6 +318,7 @@ export const translations: Record<string, readonly [string, string]> = {
 		"Built with ❤️ using React, Tailwind CSS and Vite.",
 		"Desarrollado con ❤️ usando React, Tailwind CSS y Vite."
 	],
+	"Testes": ["Testing", "Pruebas"],
 	"Banco de dados": [
 		"Databases",
 		"Bases de datos"
@@ -326,10 +327,12 @@ export const translations: Record<string, readonly [string, string]> = {
 		"Best practices",
 		"Buenas prácticas"
 	],
+	"Container": ["Container", "Contenedor"],
 	"Mensageria": [
 		"Messaging",
 		"Mensajería"
 	],
+	"Observabilidade": ["Observability", "Observabilidad"],
 	"Ferramentas": [
 		"Tools",
 		"Herramientas"
@@ -381,14 +384,6 @@ export const translations: Record<string, readonly [string, string]> = {
 	"Trabalho em equipe": [
 		"Teamwork",
 		"Trabajo en equipo"
-	],
-	"Aprendizado contínuo": [
-		"Continuous learning",
-		"Aprendizaje continuo"
-	],
-	"Flexibilidade": [
-		"Flexibility",
-		"Flexibilidad"
 	],
 	"Raciocínio lógico": [
 		"Logical thinking",

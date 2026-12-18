@@ -4,13 +4,14 @@ import OrbitImages from "../components-core/OrbitImages";
 import ScrollSection from "../components-core/scroll-section";
 import Tecnology from "../components-core/tecnology";
 import useLanguage from "../hooks/useLanguage";
+import useMobile from "../hooks/useMobile";
 import { mainSkillsList } from "../objects/mainSkillsList";
 import "./portfolio-showcase.css";
 
-const areas = mainSkillsList.map(({ title }) => ({ label: title }));
-
 export default function Skills() {
 	const { t } = useLanguage();
+	const mobile = useMobile();
+	const areas = mainSkillsList.map(({ title }) => ({ label: t(title) }));
 	const [frontIndex, setFrontIndex] = useState(0);
 	const skill = mainSkillsList[frontIndex] ?? mainSkillsList[0];
 	const technologies = (
@@ -35,13 +36,13 @@ export default function Skills() {
 					easing="easeIn"
 					itemSize={104}
 					radiusX={430}
-					radiusY={160}
+					radiusY={mobile ? 390 : 160}
 					showPath
 					pathDash={8}
 					duration={25}
 					rotation={-9}
-					hoverScale={1.5}
-					depth={1}
+					hoverScale={mobile ? 1.05 : 1.5}
+					depth={mobile ? 0.35 : 1}
 					itemRadius={6}
 					hoverSpeed={1}
 					centerContent={

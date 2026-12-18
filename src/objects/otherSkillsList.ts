@@ -20,8 +20,6 @@ export const otherSkillsList: SkillModel[] = [
 			"Autodidata",
 			"Proatividade",
 			"Trabalho em equipe",
-			"Aprendizado contínuo",
-			"Flexibilidade",
 			"Raciocínio lógico",
 			"Pensamento crítico",
 		],

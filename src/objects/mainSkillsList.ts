@@ -9,11 +9,8 @@ export const mainSkillsList: SkillModel[] = [
 			"Axios",
 			"Tailwind CSS",
 			"Vite",
-			"Class-Variance-Authority",
 			"TypeScript",
 			"JavaScript",
-			"HTML5",
-			"CSS3",
 		],
 	},
 
@@ -25,23 +22,22 @@ export const mainSkillsList: SkillModel[] = [
 			"ASP.NET Core",
 			"Entity Framework",
 			"Dapper",
-			"AutoMapper",
 		],
+	},
+
+	{
+		title: "Testes",
+		skills: ["xUnit", "React Testing Library", "Playwright", "Postman"],
 	},
 
 	{
 		title: "Banco de dados",
-		skills: ["PostgreSQL", "MariaDB", "SQL Server", "MySQL"],
+		skills: ["PostgreSQL", "SQL Server", "MySQL"],
 	},
 
 	{
 		title: "Boas práticas",
-		skills: [
-			"Clean Architecture",
-			"Domain Driven Design",
-			"SOLID",
-			"RESTful API",
-		],
+		skills: ["CI/CD", "Clean Architecture", "DDD", "SOLID", "RESTful API"],
 	},
 
 	{
@@ -50,13 +46,18 @@ export const mainSkillsList: SkillModel[] = [
 	},
 
 	{
-		title: "DevOps",
-		skills: ["GitHub Actions (CI/CD)", "Docker", "Docker Compose"],
+		title: "Container",
+		skills: ["Docker", "Docker Compose", "Kubernetes"],
 	},
 
 	{
 		title: "Mensageria",
-		skills: ["RabbitMQ"],
+		skills: ["RabbitMQ", "Kafka"],
+	},
+
+	{
+		title: "Observabilidade",
+		skills: ["Dynatrace"],
 	},
 
 	{
@@ -64,9 +65,9 @@ export const mainSkillsList: SkillModel[] = [
 		skills: [
 			"Git",
 			"GitHub",
+			"SonarQube",
 			"Codex (ChatGPT)",
 			"DBeaver",
-			"Postman",
 			"Figma",
 			"LucidChart",
 		],

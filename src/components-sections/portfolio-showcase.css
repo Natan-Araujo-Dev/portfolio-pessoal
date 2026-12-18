@@ -101,6 +101,8 @@
 	font-weight: 600;
 	line-height: 1.1;
 	text-align: center;
+	text-wrap: balance;
+	hyphens: auto;
 	overflow-wrap: anywhere;
 }
 
@@ -203,6 +205,7 @@
 
 @media (max-width: 767px) {
 	.scroll-scene#habilidades .custom-section {
+		height: max(var(--section-viewport-height), 36rem);
 		padding-block: 16px;
 		padding-inline: clamp(16px, 5vw, 32px);
 	}
@@ -232,6 +235,7 @@
 
 	.skills-orbit {
 		--skills-orbit-card-width: clamp(56px, 17vw, 68px);
+		max-width: max(360px, 55svh);
 		grid-row: 2;
 		top: auto;
 		transform: none;
@@ -252,15 +256,10 @@
 		width: var(--skills-orbit-card-width);
 		height: auto;
 		min-height: 28px;
-		padding: 1px 3px;
+		padding: 1px;
 		border-radius: 6px;
-		font-size: .675rem;
+		font-size: clamp(.625rem, 2.75vw, .675rem);
 		line-height: 1.15;
-		overflow-wrap: break-word;
-	}
-
-	.skills-orbit .orbit-item:is(:hover, :focus-visible) .orbit-item-inner {
-		transform: scale(1.05);
 	}
 
 	.skills-orbit [aria-pressed="true"] .orbit-item-inner {
